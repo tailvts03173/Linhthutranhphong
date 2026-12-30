@@ -32,6 +32,10 @@ public final class Database implements AutoCloseable {
         return new Database(dataSource);
     }
 
+    public PlayerRepository players() {
+        return new PlayerRepository(dataSource);
+    }
+
     public boolean isAlive() {
         try (Connection connection = dataSource.getConnection()) {
             return connection.isValid(2);

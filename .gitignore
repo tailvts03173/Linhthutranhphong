@@ -1,0 +1,7 @@
+.env
+target/
+*.dump
+# Eclipse
+.classpath
+.project
+.settings/
